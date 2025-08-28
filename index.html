@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Stats preview card component</title>
+  </head>
+  <body>
+    <main class="card">
+      <section class="card__content">
+        <div class="card__text">
+          <h1 class="card__title">
+            Get <span class="card__title--accent">insights</span> that help your
+            business grow.
+          </h1>
+          <p class="card__description">
+            Discover the benefits of data analytics and make better decisions
+            regarding revenue, customer experience, and overall efficiency.
+          </p>
+        </div>
+        <div class="card__stats">
+          <div class="stat">
+            <span class="stat__number">10k+</span>
+            <span class="stat__label">companies</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">314+</span>
+            <span class="stat__label">templates</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">12M+</span>
+            <span class="stat__label">queries</span>
+          </div>
+        </div>
+      </section>
+      <section class="card__image">
+        <picture>
+          <source
+            media="(max-width: 930px)"
+            srcset="images/image-header-mobile.jpg"
+          />
+          <img
+            src="/images/image-header-desktop.jpg"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+      </section>
+    </main>
+  </body>
+</html>
